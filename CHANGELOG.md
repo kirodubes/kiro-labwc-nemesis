@@ -3,6 +3,25 @@
 All notable changes to **kiro-labwc** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.03
+
+### What Changed
+- New testing twin `kiro-labwc-nemesis` (opt-in, not on any ISO), cloned with full history from
+  production `d3f3460`. First change: a user without the edition's config (made before it was installed, or a
+  deleted folder) gets it at login; before, labwc then runs on its built-in defaults, without Kiro's config.
+
+### Technical Details
+- its own session entry "Kiro labwc" (`usr/share/wayland-sessions/kiro-labwc.desktop` → `usr/bin/kiro-labwc-session`)
+  seeds `.config/labwc .config/waybar/config-labwc.jsonc` with `kiro-seed-config`, exports `DESKTOP_SESSION=labwc` and execs labwc; the upstream entry
+  is hidden (`kiro-labwc-hide-upstream-session` + pacman hook; the recipe's `.install` hides on install, un-hides on removal).
+
+### Files Modified
+- `usr/bin/kiro-labwc-session`
+- `usr/bin/kiro-labwc-hide-upstream-session`
+- `usr/share/wayland-sessions/kiro-labwc.desktop`
+- `usr/share/libalpm/hooks/kiro-labwc-hide-upstream-session.hook`
+- `CLAUDE.md`, `README.md`, `CHANGELOG.md`
+
 ## 2026.11.01
 
 ### The waybar clock follows the system language

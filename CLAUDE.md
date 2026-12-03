@@ -1,5 +1,18 @@
 # kiro-labwc — Claude project instructions
 
+**This is kiro-labwc-nemesis, the testing twin of `~/KIRO/kiro-labwc`** (cloned with full history from production `d3f3460`,
+2026-12-03). Package `kiro-labwc-nemesis` (recipe `~/KIRO-PKG-BUILD-APPS/kiro-labwc-nemesis`, flow `flow-kiro-labwc-nemesis`,
+nemesis_repo) provides/conflicts `kiro-labwc`: an opt-in swap, never on an ISO list. Every change to this edition is
+tested here first (Erik, 2026-12-03: a `-nemesis` twin for every tiling WM). **Hold:** nothing goes to production
+until Erik promotes all KiroTux ISOs at once, after considerable testing.
+
+**Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
+`production` = `~/KIRO/kiro-labwc`). **Differs from production:** its own session entry "Kiro labwc" (`usr/share/wayland-sessions/kiro-labwc.desktop` → `usr/bin/kiro-labwc-session`)
+  seeds `.config/labwc .config/waybar/config-labwc.jsonc` with `kiro-seed-config`, exports `DESKTOP_SESSION=labwc` and execs labwc; the upstream entry
+  is hidden (`kiro-labwc-hide-upstream-session` + pacman hook; the recipe's `.install` hides on install, un-hides on removal). Study: Kiro-HQ
+`STUDIES/TWM-CONFIG-FOLDER-STUDY.md`; test plan `Kirotux/TWM-TWINS-TESTPLAN.md`. **Break test** every round:
+`~/.bin/kirotux-break-test.sh --host <box-ip> kiro-labwc-nemesis`.
+
 ## Overview
 Config package for the **Kiro labwc edition** — the lightweight Openbox-style **stacking** member of
 the KIROTUX Wayland line (sibling to [kiro-hyprland](../kiro-hyprland/CLAUDE.md)). Public, open-core,
