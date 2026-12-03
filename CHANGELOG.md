@@ -6,16 +6,19 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 ## 2026.12.03
 
 ### What Changed
+- **The new ohmychadwm keys** (MASTER_TODO P2 "Wayland keybindings", twin first): 11 new binds, only where free, never overwriting: super+K cheatsheet, super+shift+F/B/N/M files, browser, editor, spotify; super+ctrl+A volume control; super+ctrl+shift+A AI agent (`claude` in alacritty); super+ctrl+L lock; alt+volume keys 1%; XF86AudioMicMute. `keybindings.txt` updated.
 - New testing twin `kiro-labwc-nemesis` (opt-in, not on any ISO), cloned with full history from
   production `d3f3460`. First change: a user without the edition's config (made before it was installed, or a
   deleted folder) gets it at login; before, labwc then runs on its built-in defaults, without Kiro's config.
 
 ### Technical Details
+- Keys: `<keybind>` entries after the super+ctrl+S cheatsheet bind; labwc binds by the first layout (`us,be`), the same as every existing key. Lock = `loginctl lock-session`, so hypridle runs its lock_cmd (hyprlock); mic and volume through `wpctl`, like the existing audio keys.
 - its own session entry "Kiro labwc" (`usr/share/wayland-sessions/kiro-labwc.desktop` → `usr/bin/kiro-labwc-session`)
   seeds `.config/labwc .config/waybar/config-labwc.jsonc` with `kiro-seed-config`, exports `DESKTOP_SESSION=labwc` and execs labwc; the upstream entry
   is hidden (`kiro-labwc-hide-upstream-session` + pacman hook; the recipe's `.install` hides on install, un-hides on removal).
 
 ### Files Modified
+- `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/keybindings.txt`
 - `usr/bin/kiro-labwc-session`
 - `usr/bin/kiro-labwc-hide-upstream-session`
 - `usr/share/wayland-sessions/kiro-labwc.desktop`
