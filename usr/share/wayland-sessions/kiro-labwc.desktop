@@ -1,5 +1,5 @@
 [Desktop Entry]
-Name=Kiro labwc
+Name=Kiro Labwc
 Comment=Kiro labwc edition (labwc with Kiro's config, created at login when missing)
 Exec=kiro-labwc-session
 Type=Application
