@@ -30,8 +30,8 @@
     <keybind key="W-t"><action name="Execute" command="alacritty" /></keybind>
     <keybind key="W-S-Return"><action name="Execute" command="thunar" /></keybind>
     <keybind key="W-e"><action name="Execute" command="code" /></keybind>
-    <keybind key="W-d"><action name="Execute" command="rofi -show drun" /></keybind>
-    <keybind key="W-space"><action name="Execute" command="rofi -show drun" /></keybind>
+    <keybind key="W-d"><action name="Execute" command="rofi -no-config -no-lazy-grab -show drun -modi drun -theme ~/.config/labwc/rofi/launcher2.rasi" /></keybind>
+    <keybind key="W-space"><action name="Execute" command="rofi -no-config -no-lazy-grab -show drun -modi drun -theme ~/.config/labwc/rofi/launcher2.rasi" /></keybind>
     <keybind key="W-S-d"><action name="Execute" command="rofi -show run" /></keybind>
     <keybind key="W-r"><action name="Execute" command="rofi-theme-selector" /></keybind>
     <keybind key="A-r"><action name="Execute" command="rofi-theme-selector" /></keybind>
@@ -71,8 +71,8 @@
     <keybind key="W-F8"><action name="Execute" command="thunar" /></keybind>
     <keybind key="W-F9"><action name="Execute" command="virt-manager" /></keybind>
     <keybind key="W-F10"><action name="Execute" command="spotify" /></keybind>
-    <keybind key="W-F11"><action name="Execute" command="rofi -show drun" /></keybind>
-    <keybind key="W-F12"><action name="Execute" command="rofi -show drun" /></keybind>
+    <keybind key="W-F11"><action name="Execute" command="rofi -no-config -no-lazy-grab -show drun -modi drun -theme ~/.config/labwc/rofi/launcher2.rasi" /></keybind>
+    <keybind key="W-F12"><action name="Execute" command="rofi -no-config -no-lazy-grab -show drun -modi drun -theme ~/.config/labwc/rofi/launcher2.rasi" /></keybind>
 
     <!-- Window management (Openbox) -->
     <keybind key="W-q"><action name="Close" /></keybind>

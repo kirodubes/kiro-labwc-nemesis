@@ -13,7 +13,7 @@
     <action name="Execute" command="firefox" />
   </item>
   <item label="App Launcher">
-    <action name="Execute" command="rofi -show drun" />
+    <action name="Execute" command="rofi -no-config -no-lazy-grab -show drun -modi drun -theme ~/.config/labwc/rofi/launcher2.rasi" />
   </item>
   <separator />
   <menu id="kiro-tools" label="Kiro Tools">
