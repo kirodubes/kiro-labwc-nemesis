@@ -11,16 +11,20 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 - **Super+Ctrl+L opens the lock-screen wallpaper picker (archlinux-betterlockscreen), as on every X11 edition; it
   no longer locks** (Erik: the same key on all systems, never a lock). Locking: archlinux-logout (Lock) or idle
   (hypridle). keybindings.txt says "Lock-screen wallpaper (archlinux-betterlockscreen)".
+- **The app menu highlights the selected entry** (Erik: amber). leftwm's launcher2 theme colours it with `@sa`,
+  which colors.rasi did not define: rofi warned on every start and drew no highlight.
 
 ### Technical Details
 - `kiro-labwc-session` replaces the untouched shipped `XKB_DEFAULT_LAYOUT=us,be` line in `~/.config/labwc/environment` with `XKBLAYOUT` (+ `XKB_DEFAULT_VARIANT`) from `/etc/vconsole.conf`. A changed line is kept; no stamp, so after `skell` the next login applies it again; no-op on the live ISO.
 - When the first layout is `be`, the untouched `W-1..9` / `W-S-1..9` desktop keybinds in `rc.xml` move to the AZERTY keysyms. Binding both sets is not safe: on QWERTY Shift+7 gives `&`.
 - The super+ctrl+L line runs archlinux-betterlockscreen instead of loginctl lock-session; the comment about the
   hypridle lock path is replaced. Existing users keep their seeded config until skell.
+- colors.rasi: `sa: #ffb30033` (the existing `bga` amber). Checked on picard (labwc): amber block on the selected entry.
 
 ### Files Modified
 - `usr/bin/kiro-labwc-session`, `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/menu.xml`, `etc/skel/.config/labwc/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm), `etc/skel/.config/waybar/config-labwc.jsonc`
 - `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/keybindings.txt`
+- `etc/skel/.config/labwc/rofi/colors.rasi`
 
 ## 2026.12.04
 
