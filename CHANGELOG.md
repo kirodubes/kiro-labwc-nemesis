@@ -20,7 +20,7 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
 ### Files Modified
 - `usr/bin/kiro-labwc-session`, `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/menu.xml`, `etc/skel/.config/labwc/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm), `etc/skel/.config/waybar/config-labwc.jsonc`
-- , 
+- `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/keybindings.txt`
 
 ## 2026.12.04
 
