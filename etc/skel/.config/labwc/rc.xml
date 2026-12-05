@@ -147,10 +147,10 @@
     <keybind key="W-x"><action name="Execute" command="archlinux-logout" /></keybind>
     <keybind key="W-S-x"><action name="Execute" command="kiro-powermenu" /></keybind>
     <keybind key="W-C-s"><action name="Execute" command="kiro-keybindings" /></keybind>
-    <!-- Keys from ohmychadwm (2026-12-03, twin first). Added only where free. Lock goes through
-         hypridle (autostart), so its lock_cmd (hyprlock) runs. -->
+    <!-- Keys from ohmychadwm (2026-12-03, twin first). Added only where free. -->
     <keybind key="W-k"><action name="Execute" command="kiro-keybindings" /></keybind>
-    <keybind key="W-C-l"><action name="Execute" command="loginctl lock-session" /></keybind>
+    <!-- super+ctrl+L opens the lock-screen wallpaper picker, never locks (Erik, 2026-12-05); lock via archlinux-logout or idle. -->
+    <keybind key="W-C-l"><action name="Execute" command="archlinux-betterlockscreen" /></keybind>
     <keybind key="W-C-a"><action name="Execute" command="pavucontrol" /></keybind>
     <keybind key="W-C-S-a"><action name="Execute" command="alacritty -e claude" /></keybind>
     <keybind key="W-S-f"><action name="Execute" command="thunar" /></keybind>

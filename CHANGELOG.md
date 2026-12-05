@@ -8,13 +8,19 @@ Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 ### What Changed
 - **The keyboard layout picked in the installer is used.** Before, the edition always started on US + Belgian (`us,be`), so a user who picked e.g. Belgian or German in Calamares typed US until Alt+Shift. On Belgian AZERTY, Super+1..9 / Super+Shift+1..9 now switch desktops (tested on picard: Super+2 did nothing).
 - **The app menu is leftwm's** (Erik): Super+D, Super+Space, Super+F11/F12, the top-left bar icon and "Applications" in the right-click menu open rofi with leftwm's `launcher2.rasi` look, not the plain rofi theme.
+- **Super+Ctrl+L opens the lock-screen wallpaper picker (archlinux-betterlockscreen), as on every X11 edition; it
+  no longer locks** (Erik: the same key on all systems, never a lock). Locking: archlinux-logout (Lock) or idle
+  (hypridle). keybindings.txt says "Lock-screen wallpaper (archlinux-betterlockscreen)".
 
 ### Technical Details
 - `kiro-labwc-session` replaces the untouched shipped `XKB_DEFAULT_LAYOUT=us,be` line in `~/.config/labwc/environment` with `XKBLAYOUT` (+ `XKB_DEFAULT_VARIANT`) from `/etc/vconsole.conf`. A changed line is kept; no stamp, so after `skell` the next login applies it again; no-op on the live ISO.
 - When the first layout is `be`, the untouched `W-1..9` / `W-S-1..9` desktop keybinds in `rc.xml` move to the AZERTY keysyms. Binding both sets is not safe: on QWERTY Shift+7 gives `&`.
+- The super+ctrl+L line runs archlinux-betterlockscreen instead of loginctl lock-session; the comment about the
+  hypridle lock path is replaced. Existing users keep their seeded config until skell.
 
 ### Files Modified
 - `usr/bin/kiro-labwc-session`, `etc/skel/.config/labwc/rc.xml`, `etc/skel/.config/labwc/menu.xml`, `etc/skel/.config/labwc/rofi/` (new: `launcher2.rasi`, `colors.rasi` from kiro-leftwm), `etc/skel/.config/waybar/config-labwc.jsonc`
+- , 
 
 ## 2026.12.04
 
