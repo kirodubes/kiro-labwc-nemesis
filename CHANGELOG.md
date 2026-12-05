@@ -3,6 +3,18 @@
 All notable changes to **kiro-labwc** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.05
+
+### What Changed
+- **The keyboard layout picked in the installer is used.** Before, the edition always started on US + Belgian (`us,be`), so a user who picked e.g. Belgian or German in Calamares typed US until Alt+Shift. On Belgian AZERTY, Super+1..9 / Super+Shift+1..9 now switch desktops (tested on picard: Super+2 did nothing).
+
+### Technical Details
+- `kiro-labwc-session` replaces the untouched shipped `XKB_DEFAULT_LAYOUT=us,be` line in `~/.config/labwc/environment` with `XKBLAYOUT` (+ `XKB_DEFAULT_VARIANT`) from `/etc/vconsole.conf`. A changed line is kept; no stamp, so after `skell` the next login applies it again; no-op on the live ISO.
+- When the first layout is `be`, the untouched `W-1..9` / `W-S-1..9` desktop keybinds in `rc.xml` move to the AZERTY keysyms. Binding both sets is not safe: on QWERTY Shift+7 gives `&`.
+
+### Files Modified
+- `usr/bin/kiro-labwc-session`
+
 ## 2026.12.04
 
 ### What Changed

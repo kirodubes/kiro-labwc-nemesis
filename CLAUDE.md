@@ -9,7 +9,7 @@ until Erik promotes all KiroTux ISOs at once, after considerable testing.
 **Sync production → twin before every flow:** `git fetch production && git merge production/main` (remote
 `production` = `~/KIRO/kiro-labwc`). **Differs from production:** its own session entry "Kiro labwc" (`usr/share/wayland-sessions/kiro-labwc.desktop` → `usr/bin/kiro-labwc-session`)
   seeds `.config/labwc .config/waybar/config-labwc.jsonc` with `kiro-seed-config`, exports `DESKTOP_SESSION=labwc` and execs labwc; the upstream entry
-  is hidden (`kiro-labwc-hide-upstream-session` + pacman hook; the recipe's `.install` hides on install, un-hides on removal). Study: Kiro-HQ
+  is hidden (`kiro-labwc-hide-upstream-session` + pacman hook; the recipe's `.install` hides on install, un-hides on removal). Also (2026-12-05): the session writes the installer keyboard layout (`/etc/vconsole.conf`) into `environment` and, for `be`, moves the desktop keys in `rc.xml` to AZERTY keysyms. Study: Kiro-HQ
 `STUDIES/TWM-CONFIG-FOLDER-STUDY.md`; test plan `Kirotux/TWM-TWINS-TESTPLAN.md`. **Break test** every round:
 `~/.bin/kirotux-break-test.sh --host <box-ip> kiro-labwc-nemesis`.
 
