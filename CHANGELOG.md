@@ -3,6 +3,31 @@
 All notable changes to **kiro-labwc** are documented here.
 Format: one dated entry per day (`YYYY.MM.DD`), newest first.
 
+## 2026.12.08
+
+### What Changed
+- **Own "Kiro Labwc" login entry.** It creates the config folder at login when it is missing (a desktop installed after the user was made never got it from skel), and the plain upstream entry is hidden by a pacman hook.
+- Keys from ohmychadwm (key sheet, files, browser, editor, spotify, volume control, AI agent, fine volume, mic mute); app menu with leftwm's rofi launcher.
+- Keyboard follows the layout picked in the installer; workspace keys work on Belgian AZERTY.
+- Super+Ctrl+L opens the lock-screen wallpaper picker; brightness keys limited to the backlight.
+
+### Technical Details
+- Promoted from the testing twin kiro-labwc-nemesis (025b5c5): its tested files copied in, not merged, so the twin's docs and package name stay there.
+- Recipe (KIRO-PKG-BUILD-APPS): the `usr/` copy step and a new `kiro-labwc.install` (hide step).
+- Tested on the twin on picard and riker (logins as new and existing users, break test, ATT install test 2026-12-08).
+
+### Files Modified
+- `etc/skel/.config/labwc/keybindings.txt`
+- `etc/skel/.config/labwc/menu.xml`
+- `etc/skel/.config/labwc/rc.xml`
+- `etc/skel/.config/labwc/rofi/colors.rasi`
+- `etc/skel/.config/labwc/rofi/launcher2.rasi`
+- `etc/skel/.config/waybar/config-labwc.jsonc`
+- `usr/bin/kiro-labwc-hide-upstream-session`
+- `usr/bin/kiro-labwc-session`
+- `usr/share/libalpm/hooks/kiro-labwc-hide-upstream-session.hook`
+- `usr/share/wayland-sessions/kiro-labwc.desktop`
+
 ## 2026.11.01
 
 ### The waybar clock follows the system language
