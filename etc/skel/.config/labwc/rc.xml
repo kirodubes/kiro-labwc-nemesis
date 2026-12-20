@@ -147,6 +147,7 @@
     <keybind key="W-x"><action name="Execute" command="archlinux-logout" /></keybind>
     <keybind key="W-S-x"><action name="Execute" command="kiro-powermenu" /></keybind>
     <keybind key="W-C-s"><action name="Execute" command="kiro-keybindings" /></keybind>
+    <keybind key="W-C-S-g"><action name="Execute" command="gaming-tweak-tool" /></keybind>
     <!-- Keys from ohmychadwm (2026-12-03, twin first). Added only where free. -->
     <keybind key="W-k"><action name="Execute" command="kiro-keybindings" /></keybind>
     <!-- super+ctrl+L opens the lock-screen wallpaper picker, never locks (Erik, 2026-12-05); lock via archlinux-logout or idle. -->
