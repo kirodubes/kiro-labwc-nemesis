@@ -132,7 +132,7 @@
     <keybind key="A-f"><action name="Execute" command="variety --favorite" /></keybind>
     <keybind key="A-Up"><action name="Execute" command="variety --pause" /></keybind>
     <keybind key="A-Down"><action name="Execute" command="variety --resume" /></keybind>
-    <keybind key="A-w"><action name="Execute" command="variety --selector" /></keybind>
+    <keybind key="W-C-space"><action name="Execute" command="variety --selector" /></keybind>
     <keybind key="A-S-n"><action name="Execute" command="sh -c 'variety --next; sleep 3; ~/.config/labwc/scripts/set-theme.sh &quot;$(variety --get)&quot;'" /></keybind>
     <keybind key="A-S-p"><action name="Execute" command="sh -c 'variety --previous; sleep 3; ~/.config/labwc/scripts/set-theme.sh &quot;$(variety --get)&quot;'" /></keybind>
     <keybind key="A-S-t"><action name="Execute" command="sh -c 'variety --trash; sleep 3; ~/.config/labwc/scripts/set-theme.sh &quot;$(variety --get)&quot;'" /></keybind>
